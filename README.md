@@ -1,186 +1,46 @@
-# Opility — Build • Automate • Grow
+<p align="center"><img src="docs/assets/banner.svg" alt="Opility" width="100%"></p>
 
-![Opility — Build • Automate • Grow](./assets/opility-four-division-lockup-v1.png)
+<h1 align="center">Opility</h1>
+<p align="center"><strong>Less busy work, more possibility.</strong></p>
+<p align="center">A founder-led technology venture: AI automation, SaaS implementation, workflow design, QA/UAT — expanding into products and education over time.</p>
 
-**Empowering businesses with AI-driven automation, SaaS implementation expertise, and intelligent workflow design.**
+<p align="center">
+  <a href="https://opility.com"><img alt="Website" src="https://img.shields.io/badge/opility.com-live-2563EB?style=for-the-badge"></a>
+  <img alt="Stage" src="https://img.shields.io/badge/stage-services%20first-blue?style=for-the-badge">
+  <a href="https://github.com/Opility"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Opility-black?style=for-the-badge&logo=github"></a>
+</p>
 
-🌐 **Website:** [opility.com](https://opility.com)  
-📧 **Email:** [hello@opility.com](mailto:hello@opility.com)  
-📱 **LinkedIn:** [Opility](https://linkedin.com/company/opility)  
-🐙 **GitHub:** [github.com/Opility](https://github.com/Opility)
+## What Opility does
 
----
+- **AI & workflow automation** — Zapier, Make, n8n, AI agents, MCP, APIs and webhooks
+- **SaaS implementation** — platform configuration, dynamic forms, conditional logic, data mapping, integrations
+- **QA/UAT** — workflow validation, regression testing, integration testing
+- **Web & creative** — websites, digital products, branding and business assets
 
-## 🎯 What We Do
+## The four divisions
 
-Opility specializes in:
+| Division | Focus | Repo |
+| --- | --- | --- |
+| **Opility AI** | Prompt packs, agents, automation playbooks | `opility-ai` *(private)* |
+| **Opility Dev** | Next.js starters & UI components (in development) | `opility-dev` *(private)* |
+| **Opility QA** | Playwright + Postman test suites | `opility-qa` *(private)* |
+| **Opility Studio** | Business-asset specs & templates (in development) | `opility-studio` *(private)* |
 
-- **AI & Workflow Automation** — Design and deploy intelligent, scalable business automations using no-code/low-code platforms
-- **SaaS Implementation & Configuration** — Configure complex SaaS workflows, forms, data mappings, and integrations
-- **QA/UAT & Process Validation** — Comprehensive testing, validation, and quality assurance for mission-critical workflows
-- **Business Process Optimization** — Turn operational friction into reliable, measurable automation
+## Products & platforms
 
-We work across industries, with deep expertise in:
-- Healthcare SaaS and compliance workflows
-- B2B lead generation and prospecting automation
-- CRM and business process automation
-- Data extraction and intelligent routing
-- Integration and API mapping
+- **`opility-website` *(private)*** — official website & storefront (Next.js, Supabase, Cloudflare). Commerce, courses, blog and academy features are **planned/in development**, not live yet.
+- **[opility-catalog-ai](https://github.com/Opility/opility-catalog-ai)** — multilingual e-commerce listing agent (Next.js + Dify), demo / in development; not a production launch.
+- **`opility-ella` *(private)*** — Ella, the guarded AI chat assistant for opility.com.
+- **`Opility-app` *(private)*** — Android showcase & companion app (Kotlin, Jetpack Compose).
 
----
+## Roadmap
 
-## 📦 Repository Structure
+1. **Services & credibility** — packaged offers, real client work, sustainable revenue *(current stage)*
+2. **Proprietary products** — turn validated workflows into reusable tools
+3. **Education** — courses and academy *(planned)*
 
-### **Core Product**
-- **[opility-website](https://github.com/Opility/opility-website)** — Official Opility website, storefront, and learning platform
-  - Next.js, Supabase, Stripe, Resend
-  - 8 professional courses, 15+ blog articles
-  - Payment processing and user authentication
+## Founder
 
-### **Developer Tools & Starter Kits**
-- **[opility-dev](https://github.com/Opility/opility-dev)** — Next.js 14 + React + TailwindCSS starter kits
-  - Glassmorphic dark theme design tokens
-  - Reusable component library
-  - Cloudflare Pages compatible
+[Naveen Sharma](https://naveensharma.net) — AI Automation & Integration Engineer | SaaS Implementation Specialist. Background includes SaaS workflow implementation and QA in healthcare, quality control in manufacturing, and franchise ownership of Shivam Institute (2012–2015).
 
-### **AI & Automation Assets**
-- **[opility-ai](https://github.com/Opility/opility-ai)** — Production AI prompts, agents, and Claude API playbooks
-  - LLM system prompt templates
-  - Workflow agent configurations
-  - Integration examples
-
-### **QA & Testing Infrastructure**
-- **[opility-qa](https://github.com/Opility/opility-qa)** — Enterprise Postman collections, Playwright automation, bug tracking
-  - Comprehensive API test suites
-  - End-to-end testing frameworks
-  - SaaS validation matrices
-
-### **Business Operations & Templates**
-- **[opility-studio](https://github.com/Opility/opility-studio)** — Notion workspaces, Canva kits, Airtable CRM bases
-  - Business operations templates
-  - Proposal and SOW templates
-  - CRM and project management bases
-
-### **Client Portal & Applications**
-- **[Opility-app](https://github.com/Opility/Opility-app)** — Business web application and client dashboard
-  - Client portal and admin interface
-  - Project management and workflow oversight
-
----
-
-## 🚀 Getting Started
-
-### For Customers
-Visit [opility.com](https://opility.com) to:
-- Explore our courses and services
-- Schedule a consultation
-- Access the learning platform
-
-### For Developers
-1. **Clone a starter kit:**
-   ```bash
-   git clone https://github.com/Opility/opility-dev.git
-   cd opility-dev
-   npm install
-   npm run dev
-   ```
-
-2. **Explore AI playbooks:**
-   - See [opility-ai](https://github.com/Opility/opility-ai) for production-ready prompt templates
-
-3. **Access QA frameworks:**
-   - See [opility-qa](https://github.com/Opility/opility-qa) for testing patterns and collections
-
-4. **Integrate with your workflows:**
-   - Use Apify actors for web data extraction
-   - Leverage Zapier integrations for business automation
-   - Deploy via Vercel or Cloudflare Pages
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend
-- Next.js 15 / React 19
-- TailwindCSS 3
-- Vite
-- Lucide React
-
-### Backend & Infrastructure
-- Node.js
-- Supabase (PostgreSQL, Auth, RLS)
-- Stripe (Payment Processing)
-- Resend (Email Service)
-- Cloudflare Pages / Vercel
-
-### Automation & Data
-- Zapier
-- Make.com
-- n8n
-- Apify (Web Scraping)
-- Claude API / LLM Integrations
-
-### QA & Testing
-- Postman
-- Playwright
-- Jest
-- Custom validation frameworks
-
----
-
-## 📚 Documentation
-
-Each repository includes comprehensive documentation:
-
-| Repository | Documentation | Purpose |
-|---|---|---|
-| **opility-website** | [README](https://github.com/Opility/opility-website/blob/main/README.md) | Full platform setup, API docs, deployment |
-| **opility-dev** | [README](https://github.com/Opility/opility-dev/blob/main/README.md) | Starter kit usage, component library |
-| **opility-ai** | [README](https://github.com/Opility/opility-ai/blob/main/README.md) | Prompt templates, integration guides |
-| **opility-qa** | [README](https://github.com/Opility/opility-qa/blob/main/README.md) | Test frameworks, validation matrices |
-| **opility-studio** | [README](https://github.com/Opility/opility-studio/blob/main/README.md) | Template catalog, usage guide |
-
----
-
-## 🤝 Contributing
-
-We welcome contributions!
-
-### Security
-Found a security issue? Please email [security@opility.com](mailto:security@opility.com) instead of using GitHub issues.
-
----
-
-## 📞 Contact & Support
-
-- **Website:** [opility.com](https://opility.com)
-- **Email (General):** [hello@opility.com](mailto:hello@opility.com)
-- **Email (Support):** [support@opility.com](mailto:support@opility.com)
-- **LinkedIn:** [Opility](https://linkedin.com/company/opility)
-- **GitHub:** [github.com/Opility](https://github.com/Opility)
-
----
-
-## 📄 License
-
-Most Opility repositories are licensed under MIT. Some assets are proprietary. See individual repository LICENSE files for details.
-
----
-
-## 🌟 About Us
-
-**Opility** is built and maintained by [Naveen Sharma](https://github.com/naveensharmatech) and the team.
-
-We specialize in turning complex business processes into elegant, reliable automation. From healthcare SaaS to B2B workflows, we design systems that scale.
-
-**Core Values:**
-- 🎯 **Results-Driven** — We measure success by business outcomes, not complexity
-- 🔒 **Reliable** — Every automation is built for production with comprehensive validation
-- 📚 **Educational** — We share knowledge through courses, documentation, and open-source work
-- 🤝 **Collaborative** — We work closely with teams and respect existing systems
-
----
-
-**Made with ❤️ by Opility**
-
-*Automate your business. Scale with confidence. Grow faster.*
+🌐 [opility.com](https://opility.com) · ✉️ [hello@opility.com](mailto:hello@opility.com)
