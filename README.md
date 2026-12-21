@@ -21,17 +21,17 @@
 
 | Division | Focus | Repo |
 | --- | --- | --- |
-| **Opility AI** | Prompt packs, agents, automation playbooks | [opility-ai](https://github.com/Opility/opility-ai) |
-| **Opility Dev** | Next.js starters & UI components (in development) | [opility-dev](https://github.com/Opility/opility-dev) |
-| **Opility QA** | Playwright + Postman test suites | [opility-qa](https://github.com/Opility/opility-qa) |
-| **Opility Studio** | Business-asset specs & templates (in development) | [opility-studio](https://github.com/Opility/opility-studio) |
+| **Opility AI** | Prompt packs, agents, automation playbooks | `opility-ai` *(private)* |
+| **Opility Dev** | Next.js starters & UI components (in development) | `opility-dev` *(private)* |
+| **Opility QA** | Playwright + Postman test suites | `opility-qa` *(private)* |
+| **Opility Studio** | Business-asset specs & templates (in development) | `opility-studio` *(private)* |
 
 ## Products & platforms
 
-- **[opility-website](https://github.com/Opility/opility-website)** — official website & storefront (Next.js, Supabase, Cloudflare). Commerce, courses, blog and academy features are **planned/in development**, not live yet.
-- **[opility-catalog-ai](https://github.com/Opility/opility-catalog-ai)** — multilingual e-commerce listing agent (Next.js + Dify), private-preview stage.
-- **[opility-ella](https://github.com/Opility/opility-ella)** — Ella, the guarded AI chat assistant for opility.com.
-- **[Opility-app](https://github.com/Opility/Opility-app)** — Android showcase & companion app (Kotlin, Jetpack Compose).
+- **`opility-website` *(private)*** — official website & storefront (Next.js, Supabase, Cloudflare). Commerce, courses, blog and academy features are **planned/in development**, not live yet.
+- **[opility-catalog-ai](https://github.com/Opility/opility-catalog-ai)** — multilingual e-commerce listing agent (Next.js + Dify), demo / in development; not a production launch.
+- **`opility-ella` *(private)*** — Ella, the guarded AI chat assistant for opility.com.
+- **`Opility-app` *(private)*** — Android showcase & companion app (Kotlin, Jetpack Compose).
 
 ## Roadmap
 
@@ -41,6 +41,6 @@
 
 ## Founder
 
-[Naveen Sharma](https://naveensharma.net) — AI Automation & Integration Engineer | SaaS Implementation Specialist. Background includes SaaS workflow implementation and QA in healthcare, quality control in manufacturing, and franchise business ownership since 2012.
+[Naveen Sharma](https://naveensharma.net) — AI Automation & Integration Engineer | SaaS Implementation Specialist. Background includes SaaS workflow implementation and QA in healthcare, quality control in manufacturing, and franchise ownership of Shivam Institute (2012–2015).
 
-🌐 [opility.com](https://opility.com) · ✉️ [hello@opility.com](mailto:hello@opility.com) · 💼 [LinkedIn](https://linkedin.com/company/opility)
+🌐 [opility.com](https://opility.com) · ✉️ [hello@opility.com](mailto:hello@opility.com)
