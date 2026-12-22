@@ -2,12 +2,11 @@
 
 <h1 align="center">Opility</h1>
 <p align="center"><strong>Less busy work, more possibility.</strong></p>
-<p align="center">A founder-led technology venture: AI automation, SaaS implementation, workflow design, QA/UAT — expanding into products and education over time.</p>
+<p align="center">A founder-led technology venture for AI automation, SaaS implementation, workflow design, and QA.</p>
 
 <p align="center">
-  <a href="https://opility.com"><img alt="Website" src="https://img.shields.io/badge/opility.com-live-2563EB?style=for-the-badge"></a>
-  <img alt="Stage" src="https://img.shields.io/badge/stage-services%20first-blue?style=for-the-badge">
-  <a href="https://github.com/Opility"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Opility-black?style=for-the-badge&logo=github"></a>
+  <a href="https://opility.com"><img alt="Website" src="https://img.shields.io/badge/opility.com-2563EB?style=flat-square"></a>
+  <a href="https://github.com/Opility"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Opility-black?style=flat-square&logo=github"></a>
 </p>
 
 ## What Opility does
@@ -19,28 +18,28 @@
 
 ## The four divisions
 
-| Division | Focus | Repo |
-| --- | --- | --- |
-| **Opility AI** | Prompt packs, agents, automation playbooks | `opility-ai` *(private)* |
-| **Opility Dev** | Next.js starters & UI components (in development) | `opility-dev` *(private)* |
-| **Opility QA** | Playwright + Postman test suites | `opility-qa` *(private)* |
-| **Opility Studio** | Business-asset specs & templates (in development) | `opility-studio` *(private)* |
+Opility is organised into four divisions under one brand — **Build • Automate • Grow**:
+
+| Division | Focus |
+| --- | --- |
+| **Opility AI** | Prompt packs, agents, and automation playbooks |
+| **Opility Dev** | Websites, apps, and implementation |
+| **Opility QA** | Playwright and Postman test suites, UAT and regression |
+| **Opility Studio** | Branding, design, and business-asset templates |
 
 ## Products & platforms
 
-- **`opility-website` *(private)*** — official website & storefront (Next.js, Supabase, Cloudflare). Commerce, courses, blog and academy features are **planned/in development**, not live yet.
-- **[opility-catalog-ai](https://github.com/Opility/opility-catalog-ai)** — multilingual e-commerce listing agent (Next.js + Dify), demo / in development; not a production launch.
-- **`opility-ella` *(private)*** — Ella, the guarded AI chat assistant for opility.com.
-- **`Opility-app` *(private)*** — Android showcase & companion app (Kotlin, Jetpack Compose).
-
-## Roadmap
-
-1. **Services & credibility** — packaged offers, real client work, sustainable revenue *(current stage)*
-2. **Proprietary products** — turn validated workflows into reusable tools
-3. **Education** — courses and academy *(planned)*
+- **Opility website** — the official site at [opility.com](https://opility.com), built with Next.js and Cloudflare.
+- **[Opility Catalog AI](https://github.com/Opility/opility-catalog-ai)** — Ella, a multilingual e-commerce listing assistant that turns verified product facts into listing drafts (Next.js + Dify).
+- **Ella assistant** — the AI chat assistant for opility.com, answering from approved Opility knowledge.
+- **Opility app** — Android companion app built with Kotlin and Jetpack Compose.
 
 ## Founder
 
 [Naveen Sharma](https://naveensharma.net) — AI Automation & Integration Engineer | SaaS Implementation Specialist. Background includes SaaS workflow implementation and QA in healthcare, quality control in manufacturing, and franchise ownership of Shivam Institute (2012–2015).
 
-🌐 [opility.com](https://opility.com) · ✉️ [hello@opility.com](mailto:hello@opility.com)
+[opility.com](https://opility.com) · [hello@opility.com](mailto:hello@opility.com)
+
+## License
+
+See [LICENSE](LICENSE).
